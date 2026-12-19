@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Description>Run WireMock.Net in an in-process CsLinux machine.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CsLinux" Version="0.1.0-rc.3" />
+  </ItemGroup>
+
+</Project>
