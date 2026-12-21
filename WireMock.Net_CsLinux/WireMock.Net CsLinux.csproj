@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="CsLinux" Version="0.1.0-rc.3" />
+    <PackageReference Include="CsLinux" Version="0.1.0" />
   </ItemGroup>
 
 </Project>
